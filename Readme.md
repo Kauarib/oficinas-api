@@ -75,7 +75,7 @@ DELETE /ordens-servico/:id
 
 👨‍💻 Autor
 Kauã Ribeiro
-Estudante de Engenharia de Software | Backend Developer
+Estudante de Análise e Desenvolvimento de Sistemas | Desenvolvedor Full Stack Júnior
 
 📄 Licença
 MIT
